@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="title_first_project">Hello The First Project</string>
+    <string name="student_name">Sorn Sophiram</string>
+    <string name="star_desc">Star icon</string>
+    <string name="role_teacher">Teacher</string>
+    <string name="gender_female">Female</string>
+    <string name="gender_male">Male</string>
+    <string name="option_label">Option</string>
+    <string name="btn_login">Login</string>
+</resources>

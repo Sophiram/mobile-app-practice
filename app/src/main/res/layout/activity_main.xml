@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <EditText
+        android:id="@+id/etInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="បញ្ចូលឈ្មោះ ឬ URL គេហទំព័រ..."
+        android:inputType="text" />
+
+    <!-- 1. Intent មិនទាន់បោះ Data -->
+    <Button
+        android:id="@+id/btnNoData"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="1. Go to SecondActivity (No Data)" />
+
+    <!-- 2. Intent បោះ Data ទៅ SecondActivity -->
+    <Button
+        android:id="@+id/btnSendData"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="2. Go to SecondActivity (Send Data)" />
+
+    <!-- 3. Intent ទទួល Data ត្រឡប់មកពី SecondActivity -->
+    <Button
+        android:id="@+id/btnGetResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="3. Go to SecondActivity (Get Data Back)" />
+
+    <!-- 4. Intent បោះ Data ទៅ Website -->
+    <Button
+        android:id="@+id/btnOpenWeb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="4. Open Website (Implicit Intent)" />
+
+    <TextView
+        android:id="@+id/tvReturnResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Result from Screen 2 will appear here"
+        android:textSize="18sp" />
+
+</LinearLayout>
